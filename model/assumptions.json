@@ -1,0 +1,39 @@
+{
+  "_units": "C$ millions unless noted",
+  "discount_rate": 0.075,
+  "growth": 0.02,
+  "cost_of_equity": 0.095,
+  "useful_life_years": {
+    "great_lakes_dry_bulk": 45,
+    "canadian_tankers": 28,
+    "ocean": 27
+  },
+  "canadian_share_of_dry_dock": 0.65,
+  "scenarios": {
+    "bear": {
+      "dry_bulk": 82,
+      "tankers": 50,
+      "ocean": 66,
+      "corporate": -28,
+      "jv_multiple_of_book": 0.85
+    },
+    "base": {
+      "dry_bulk": 100,
+      "tankers": 54,
+      "ocean": 78,
+      "corporate": -26,
+      "jv_multiple_of_book": 1.0
+    },
+    "bull": {
+      "dry_bulk": 118,
+      "tankers": 58,
+      "ocean": 88,
+      "corporate": -24,
+      "jv_multiple_of_book": 1.25
+    }
+  },
+  "next_dividend_12m": 1.24,
+  "buy_below": 25.0,
+  "borrowing_cost": 0.05,
+  "_why_ocean_is_78": "Halfway between the 2023 to 2025 average at the new 50% share (72.5) and the last 12 months like for like (84.2). A normal year has ships in dry-dock."
+}

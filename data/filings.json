@@ -1,0 +1,476 @@
+{
+ "_units": "C$ thousands unless noted. Q3-26 = 2026 Q3 interim report, Q3-25 = 2025 Q3 interim report, AR25 = 2025 annual report. Page numbers are PDF pages.",
+ "price": {
+  "value": 34.8,
+  "date": "2026-12-24",
+  "year_ago": 18.7,
+  "year_ago_date": "2025-12-24",
+  "source": "TSX close, via Yahoo Finance chart data"
+ },
+ "shares_k": {
+  "value": 40567.816,
+  "source": "Q3-26 p5"
+ },
+ "options_k": {
+  "value": 1002.71,
+  "strike": 19.39,
+  "source": "Q3-26 p35, note 22"
+ },
+ "converts": {
+  "principal": 100500,
+  "conversion_price": 46.95,
+  "source": "News releases Nov 4 and Nov 6, 2026"
+ },
+ "net_earnings": {
+  "fy24": 91638,
+  "9m24": 40125,
+  "fy25": 143025,
+  "9m25": 49040,
+  "9m26": 91993,
+  "source": "AR25 p40, Q3-26 p17, Q3-24"
+ },
+ "one_offs": {
+  "q4_24_impairment_reversal_net": 13015,
+  "q4_25_cement_sale_gain": 71517,
+  "q4_25_receivable_writedown_after_tax": 3307,
+  "9m26_dry_bulk_ship_gain_pre_tax": 20583,
+  "9m26_ocean_ships_gain": 8882,
+  "9m26_land_gain": 119,
+  "9m26_acquisition_gain": 3314,
+  "9m26_jv_sale_losses": 1508,
+  "q4_24_jv_sale_losses": 392,
+  "9m25_jv_sale_gain": 41,
+  "source": "AR25 p42, Q3-26 p6, p7, p10, p12, Q3-25 p6, AR25 p40 (joint venture ship sales)"
+ },
+ "tax_rate": 0.265,
+ "ebitda_total": {
+  "fy25": 230987,
+  "9m25": 159941,
+  "9m26": 182132,
+  "source": "AR25 p40, Q3-26 p6"
+ },
+ "segment_operating_earnings": {
+  "dry_bulk": {
+   "fy25": 55433,
+   "9m25": 28034,
+   "9m26": 39636
+  },
+  "tankers": {
+   "fy25": 22046,
+   "9m25": 11295,
+   "9m26": 16253
+  },
+  "ocean": {
+   "fy25": 23588,
+   "9m25": 25667,
+   "9m26": 36673
+  },
+  "corporate": {
+   "fy25": -20869,
+   "9m25": -14746,
+   "9m26": -22761
+  }
+ },
+ "segment_da": {
+  "dry_bulk": {
+   "fy25": 31296,
+   "9m25": 23173,
+   "9m26": 25728
+  },
+  "tankers": {
+   "fy25": 23130,
+   "9m25": 16275,
+   "9m26": 19780
+  },
+  "ocean": {
+   "fy25": 29790,
+   "9m25": 19867,
+   "9m26": 21213
+  },
+  "corporate": {
+   "fy25": 1713,
+   "9m25": 1256,
+   "9m26": 1099
+  }
+ },
+ "balance_sheet": {
+  "long_term_debt_principal": 615380,
+  "short_term_borrowings": 117966,
+  "cash": 38331,
+  "special_dividend_paid_oct_2026": 40568,
+  "joint_ventures_book": 424963,
+  "instalments_receivable": 26307,
+  "vessels_under_construction": 28925,
+  "ocean_vessels_book": 469575,
+  "pool_contract_book": 46552,
+  "equity": 1098431,
+  "source": "Q3-26 p18, notes 6, 9, 10, 11, 13, 15"
+ },
+ "company_replacement_value": {
+  "fleet_total": 2400000,
+  "canadian_fleet": 1600000,
+  "source": "Company background presentation, Nov 2026, p3"
+ },
+ "maintenance_capital": {
+  "fy23": 35053,
+  "fy24": 23767,
+  "fy25": 35332,
+  "source": "AR25 p50"
+ },
+ "pool_deal": {
+  "price": 154627,
+  "ocean_da_q3_26": 7884,
+  "pro_forma_9m_net": 10527,
+  "contributed_net": 3925,
+  "vessel_fair_value": 108055,
+  "closed": "2026-06-18",
+  "pro_forma_9m_revenue": 37259,
+  "contributed_revenue": 15280,
+  "ocean_revenue_9m26": 167840,
+  "source": "Q3-26 p9 and p36, note 23"
+ },
+ "cash_history": {
+  "_note": "operating cash flow, net investing cash flow, interest paid, interest received (only where it is not already inside investing), company-defined free cash flow, dividends paid",
+  "2019": [
+   137758,
+   -153367,
+   18578,
+   0,
+   93186,
+   43381
+  ],
+  "2020": [
+   157061,
+   -87187,
+   30207,
+   0,
+   104496,
+   18431
+  ],
+  "2021": [
+   162381,
+   -16225,
+   18208,
+   81,
+   134378,
+   122744
+  ],
+  "2022": [
+   133130,
+   -65872,
+   17953,
+   1241,
+   99192,
+   25065
+  ],
+  "2023": [
+   124207,
+   -127779,
+   17890,
+   3267,
+   66067,
+   77102
+  ],
+  "2024": [
+   155389,
+   -183752,
+   21186,
+   2648,
+   77097,
+   29733
+  ],
+  "2025": [
+   167292,
+   -212677,
+   32583,
+   660,
+   92918,
+   31701
+  ],
+  "9M 2026": [
+   103634,
+   -230710,
+   21227,
+   428,
+   57987,
+   24966
+  ],
+  "source": "Cash flow statements and MD&A in annual reports 2020 to 2025, Q3-26 p14 and p20"
+ },
+ "history": {
+  "_note": "year-end TSX close, adjusted EPS as the company reports it, shareholders equity, shares outstanding (thousands), adjusted ROE %",
+  "2019": [
+   13.04,
+   1.05,
+   660421,
+   37824.543,
+   5.89
+  ],
+  "2020": [
+   13.92,
+   1.36,
+   560616,
+   37800.943,
+   8.43
+  ],
+  "2021": [
+   17.03,
+   2.17,
+   640283,
+   37800.943,
+   13.68
+  ],
+  "2022": [
+   18.22,
+   2.61,
+   726024,
+   38001.872,
+   14.48
+  ],
+  "2023": [
+   14.95,
+   2.15,
+   778309,
+   38649.996,
+   11.02
+  ],
+  "2024": [
+   14.8,
+   1.97,
+   899848,
+   40567.816,
+   9.37
+  ],
+  "2025": [
+   18.9,
+   1.85,
+   1008340,
+   40567.816,
+   7.84
+  ]
+ },
+ "dry_bulk_volumes_kt_9m": {
+  "iron_and_steel": [
+   7694,
+   5351
+  ],
+  "construction": [
+   1811,
+   2825
+  ],
+  "agriculture": [
+   2530,
+   3554
+  ],
+  "salt": [
+   2471,
+   3242
+  ],
+  "source": "Q3-26 p7, 9M25 then 9M26"
+ },
+ "cement_gain_at_100_percent": {
+  "gain_on_the_51_sold": 72947,
+  "markup_of_the_49_kept": 70086,
+  "source": "AR25 p47 and p74. Algoma's half is the 71,517 above"
+ },
+ "left_in_last_12_months": {
+  "_note": "Bad luck I did not strip out of clean earnings, because the company leaves it in its own adjusted figure too",
+  "unpaid_bills": 7879,
+  "unpaid_bills_ocean": 5561,
+  "deal_costs": 1837,
+  "company_fx_loss": 4976,
+  "jv_fx_gain": 1624,
+  "derivative_paper_gain": 1194,
+  "source": "AR25 p78 (allowance 7,959 less 80), AR25 p45 less Q3-25 (ocean share), Q3-26 p35 (deal costs), AR25 p40 and Q3-26 p6 (currency), AR25 p61 (derivative)"
+ },
+ "joint_ventures": {
+  "_note": "Algoma's share, in the order the company's EBITDA table lists it",
+  "net_earnings": {
+   "fy25": 98198,
+   "9m25": 18761,
+   "9m26": 22694
+  },
+  "interest": {
+   "fy25": 9732,
+   "9m25": 7357,
+   "9m26": 7642
+  },
+  "currency": {
+   "fy25": -1160,
+   "9m25": -1160,
+   "9m26": -1624
+  },
+  "depreciation": {
+   "fy25": 27519,
+   "9m25": 23189,
+   "9m26": 13921
+  },
+  "tax": {
+   "fy25": 935,
+   "9m25": 1014,
+   "9m26": 370
+  },
+  "ship_sales": {
+   "fy25": -41,
+   "9m25": -41,
+   "9m26": 1508
+  },
+  "one_time": {
+   "fy25": -71517,
+   "9m25": 0,
+   "9m26": 0
+  },
+  "source": "AR25 p40, Q3-26 p6 and p17"
+ },
+ "ocean_history": {
+  "_note": "operating earnings, depreciation, ship-days lost to dry-docking",
+  "2023": [
+   25723,
+   24261,
+   392
+  ],
+  "2024": [
+   39491,
+   26315,
+   142
+  ],
+  "2025": [
+   23588,
+   29790,
+   354
+  ],
+  "9M 2026": [
+   36673,
+   21213,
+   44
+  ],
+  "q3_26_operating_earnings": 14525,
+  "source": "AR25 p45, Q3-26 p9"
+ },
+ "lakes_history": {
+  "_note": "revenue, EBITDA, cargo in thousands of tonnes",
+  "2023": [
+   408170,
+   85041,
+   20698
+  ],
+  "2024": [
+   375159,
+   70143,
+   18245
+  ],
+  "2025": [
+   405072,
+   86729,
+   20034
+  ],
+  "source": "AR25 p43"
+ },
+ "segment_revenue_2025": {
+  "dry_bulk": 405072,
+  "tankers": 177832,
+  "ocean": 175520,
+  "corporate": 2632,
+  "source": "AR25 p91"
+ },
+ "largest_customer_2025": {
+  "revenue": 152568,
+  "segment": "tankers",
+  "source": "AR25 p92. The company does not name it"
+ },
+ "revenue": {
+  "fy25": 761056,
+  "9m25": 546951,
+  "9m26": 673805,
+  "source": "AR25 p61, Q3-26 p17"
+ },
+ "five_years": {
+  "_note": "revenue, EBITDA as the company reports it, long-term debt principal, short-term borrowings, cash",
+  "2021": [
+   598873,
+   188983,
+   400851,
+   0,
+   108942
+  ],
+  "2022": [
+   677942,
+   204961,
+   410362,
+   0,
+   141968
+  ],
+  "2023": [
+   721220,
+   186042,
+   383320,
+   0,
+   32831
+  ],
+  "2024": [
+   703444,
+   200494,
+   339713,
+   78267,
+   3545
+  ],
+  "2025": [
+   761056,
+   230987,
+   429005,
+   117412,
+   37158
+  ],
+  "source": "Annual reports 2021 to 2025"
+ },
+ "equity_sep_30_2025": {
+  "value": 927348,
+  "source": "Q3-25 p18"
+ },
+ "fleet_deals": {
+  "_note": "US$ millions",
+  "american_steamship": {
+   "what": "12 US-flag ships on the Great Lakes",
+   "buyer": "Rand Logistics",
+   "year": 2020,
+   "price": 260,
+   "segment_profit_2019": 46.1,
+   "one_time_gain": 10.5,
+   "interest": 6.1,
+   "depreciation": 10.6,
+   "source": "GATX news release, Feb 10, 2020. GATX 10-K for 2019, American Steamship segment table. Segment profit leaves out head office costs, and GATX doesn't split them out",
+   "revenue": 191.7,
+   "maintenance": 24.5,
+   "operating_costs": 114.3,
+   "other_expense": 0.6
+  },
+  "overseas_shipholding": {
+   "what": "US-flag tankers",
+   "buyer": "Saltchuk",
+   "year": 2024,
+   "price": 950,
+   "adjusted_ebitda_2023": 175.7,
+   "source": "OSG news releases, Mar 11 and Jul 10, 2024. Price is enterprise value"
+  }
+ },
+ "seaway_cargo_kt": {
+  "2025_full_season": 36950,
+  "to_november": {
+   "2025": 32499,
+   "2026": 34553
+  },
+  "grain_to_september": {
+   "2025": 7557,
+   "2026": 7330
+  },
+  "source": "St. Lawrence Seaway Management Corporation monthly traffic, Sep and Nov 2026. Full 2025 season as reported by DataPortuaria"
+ },
+ "what_others_say": {
+  "pe_msn_dec_24": 7.58,
+  "pe_gurufocus_dec_29": 7.59,
+  "pe_without_one_time_items_gurufocus_dec_29": 7.5,
+  "average_target": 35.7,
+  "ratings": "4 buy, 1 hold",
+  "source": "MSN Money, Dec 24, 2026. GuruFocus and stocksguide.com pages opened Dec 29, 2026. GuruFocus still used C$34.80"
+ }
+}
